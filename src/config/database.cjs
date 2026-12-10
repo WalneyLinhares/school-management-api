@@ -16,6 +16,7 @@ module.exports = {
     },
     dialectOptions: {
         timezone: 'America/Sao_Paulo',
+        connectionTimeout: 10000,
     },
     timezone: 'America/Sao_Paulo',
 };
