@@ -3,3 +3,5 @@ node_modules
 *.log
 .env
 *.jpg
+uploads/images/*
+!uploads/images/.gitkeep
