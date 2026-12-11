@@ -21,6 +21,7 @@ class FotoController {
 
                 return res.json(foto);
             } catch (e) {
+                console.error(e);
                 return res.status(400).json({
                     errors: ['Aluno not found'],
                 });
