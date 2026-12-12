@@ -1,4 +1,4 @@
-import dotenv from 'dotenv';
+import 'dotenv/config';
 import express from 'express';
 import {resolve} from 'path';
 import homeRoutes from './src/routes/homeRoutes.js';
@@ -7,8 +7,6 @@ import tokenRoutes from './src/routes/tokenRoutes.js';
 import alunoRoutes from "./src/routes/alunoRoutes.js";
 import fotoRoutes from "./src/routes/fotoRoutes.js";
 import './src/database/index.js';
-
-dotenv.config();
 
 class App {
     constructor() {
